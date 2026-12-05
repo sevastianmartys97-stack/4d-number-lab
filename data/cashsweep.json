@@ -1,10 +1,10 @@
 {
   "market": "Cash Sweep",
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-05",
   "historyCoverage": {
-    "drawCount": 918,
+    "drawCount": 919,
     "oldestDate": "2021-02-14",
-    "newestDate": "2026-12-02"
+    "newestDate": "2026-12-05"
   },
   "historyRange": {
     "from": "2021-01-01",
@@ -12,6 +12,37 @@
   },
   "historySource": "4D2U historical Cash Sweep archive + existing records",
   "draws": [
+    {
+      "draw": "",
+      "date": "2026-12-05",
+      "first": "5645",
+      "second": "1982",
+      "third": "1126",
+      "special": [
+        "9632",
+        "7816",
+        "0710",
+        "2791",
+        "1981",
+        "2752",
+        "1197",
+        "5441",
+        "4492",
+        "9200"
+      ],
+      "consolation": [
+        "4570",
+        "6857",
+        "5616",
+        "8410",
+        "3194",
+        "7329",
+        "2526",
+        "4624",
+        "2437",
+        "8937"
+      ]
+    },
     {
       "draw": "",
       "date": "2026-12-02",
