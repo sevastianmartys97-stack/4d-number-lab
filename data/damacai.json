@@ -1,10 +1,10 @@
 {
   "market": "Da Ma Cai",
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-13",
   "historyCoverage": {
-    "drawCount": 940,
+    "drawCount": 941,
     "oldestDate": "2021-01-02",
-    "newestDate": "2026-12-12"
+    "newestDate": "2026-12-13"
   },
   "historyRange": {
     "from": "2021-01-01",
@@ -12,6 +12,37 @@
   },
   "historySource": "deadboy18/malaysia-4d public historical CSV + existing recent records",
   "draws": [
+    {
+      "draw": "",
+      "date": "2026-12-13",
+      "first": "3573",
+      "second": "9633",
+      "third": "8470",
+      "special": [
+        "2071",
+        "4884",
+        "8702",
+        "8658",
+        "7790",
+        "8139",
+        "6704",
+        "1305",
+        "2211",
+        "8497"
+      ],
+      "consolation": [
+        "7955",
+        "2839",
+        "1340",
+        "4442",
+        "6122",
+        "7000",
+        "1197",
+        "1805",
+        "4416",
+        "7858"
+      ]
+    },
     {
       "draw": "",
       "date": "2026-12-12",
