@@ -1,10 +1,10 @@
 {
   "market": "Sports Toto",
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-23",
   "historyCoverage": {
-    "drawCount": 942,
+    "drawCount": 943,
     "oldestDate": "2021-01-02",
-    "newestDate": "2026-12-20"
+    "newestDate": "2026-12-23"
   },
   "historyRange": {
     "from": "2021-01-01",
@@ -12,6 +12,37 @@
   },
   "historySource": "deadboy18/malaysia-4d public historical CSV + existing recent records",
   "draws": [
+    {
+      "draw": "",
+      "date": "2026-12-23",
+      "first": "6332",
+      "second": "7215",
+      "third": "3902",
+      "special": [
+        "4075",
+        "2909",
+        "4860",
+        "5280",
+        "9148",
+        "6418",
+        "5078",
+        "0924",
+        "3991",
+        "6609"
+      ],
+      "consolation": [
+        "3898",
+        "3922",
+        "6363",
+        "9302",
+        "4326",
+        "5744",
+        "6866",
+        "6759",
+        "3631",
+        "8506"
+      ]
+    },
     {
       "draw": "",
       "date": "2026-12-20",
