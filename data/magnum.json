@@ -1,10 +1,10 @@
 {
   "market": "Magnum 4D",
-  "lastUpdated": "2026-12-27",
+  "lastUpdated": "2026-12-29",
   "historyCoverage": {
-    "drawCount": 961,
+    "drawCount": 962,
     "oldestDate": "2021-01-02",
-    "newestDate": "2026-12-27"
+    "newestDate": "2026-12-29"
   },
   "historyRange": {
     "from": "2021-01-01",
@@ -12,6 +12,37 @@
   },
   "historySource": "deadboy18/malaysia-4d public historical CSV + existing recent records",
   "draws": [
+    {
+      "draw": "",
+      "date": "2026-12-29",
+      "first": "6609",
+      "second": "2746",
+      "third": "4367",
+      "special": [
+        "1824",
+        "7599",
+        "8650",
+        "7016",
+        "9831",
+        "9097",
+        "0317",
+        "7792",
+        "0610",
+        "6940"
+      ],
+      "consolation": [
+        "8294",
+        "0179",
+        "9877",
+        "7674",
+        "1090",
+        "8883",
+        "3414",
+        "9078",
+        "1429",
+        "5785"
+      ]
+    },
     {
       "draw": "",
       "date": "2026-12-27",
